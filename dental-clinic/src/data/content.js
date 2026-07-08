@@ -63,8 +63,8 @@ export const GALLERY_ITEMS = [
 ];
 
 export const REVIEWS = [
-  { name: "Ananya Mishra", initials: "AM", rating: 5, review: "Absolutely painless root canal treatment. Dr. Prakhar and the team made me feel at ease from the first visit." },
-  { name: "Rohit Sahoo", initials: "RS", rating: 5, review: "Best dental clinic in Bhubaneswar. The clinic is spotless and the staff explain every step clearly." },
+  { name: "Ananya Mishra", initials: "AM", rating: 5, review: "Absolutely painless root canal treatment. Dr. Nidhi Singh and the team made me feel at ease from the first visit." },
+  { name: "Rohit Sahoo", initials: "RS", rating: 5, review: "Best dental clinic in Sasaram. The clinic is spotless and the staff explain every step clearly." },
   { name: "Priya Nayak", initials: "PN", rating: 5, review: "Got my smile makeover done here — the results are beyond what I imagined. Highly recommend!" },
   { name: "Debasish Patra", initials: "DP", rating: 5, review: "Same-day appointment for a dental emergency and the care was outstanding. Truly grateful." },
   { name: "Swagatika Behera", initials: "SB", rating: 5, review: "My kids actually look forward to their dental visits now. Gentle and patient with children." },
@@ -89,7 +89,7 @@ export const FACILITIES = [
 
 export const JOURNEY = [
   { step: 1, title: "Book Appointment", desc: "Choose a convenient date and time online." },
-  { step: 2, title: "Consultation", desc: "Discuss your concerns with Dr. Prakhar." },
+  { step: 2, title: "Consultation", desc: "Discuss your concerns with Dr. Nidhi Singh." },
   { step: 3, title: "Diagnosis", desc: "Digital imaging for an accurate diagnosis." },
   { step: 4, title: "Treatment", desc: "Comfortable, precise, pain-free treatment." },
   { step: 5, title: "Healthy Smile", desc: "Walk out with a confident, healthy smile." },
@@ -105,12 +105,12 @@ export const FAQS = [
 ];
 
 export const CLINIC = {
-  name: "Prakhar Pragya Dental Clinic",
-  doctor: "Dr. Rahul Kumar, MDS Orthodontics",
+  name: "Star Dental Care",
+  doctor: "Dr. Nidhi Singh",
   phone: "+91 98765 43210",
   whatsapp: "919876543210",
-  email: "care@prakharpragyadental.in",
-  address: "Mishra market, Canara Bank ke niche, Near Canara Bank, Lakhisarai, Bihar 811311",
+  email: "care@stardentalcare.in",
+  address: "Ground Floor, CMC Building, Kali Asthan, Navaratan Bazar, Laxkariganj, Sasaram, Bihar 821115",
   hours: "Mon – Sat: 9:00 AM – 8:00 PM · Sun: Emergency only",
 };
 

@@ -35,10 +35,10 @@ export default function Navbar() {
             <ToothMark className="w-9 h-9" />
             <div className="leading-tight">
               <p className="font-display font-bold text-[15px] sm:text-base text-ink">
-                Prakhar Pragya
+                Star
               </p>
               <p className="text-[11px] tracking-wide text-primary font-semibold uppercase">
-                Dental Clinic
+                Dental Care
               </p>
             </div>
           </a>

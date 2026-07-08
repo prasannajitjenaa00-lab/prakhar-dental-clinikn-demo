@@ -172,7 +172,7 @@ export default function Hero() {
           <div className="relative rounded-[2.5rem] bg-gradient-to-b from-[#EAF3FF] to-white p-8 shadow-[0_30px_60px_rgba(10,132,255,0.15)]">
             <img
               src="/doctor.png"
-              alt="Dr Rahul Kumar"
+              alt={CLINIC.doctor}
               className="w-full h-auto rounded-[1.5rem] object-cover"
             />
           </div>
@@ -204,7 +204,7 @@ export default function Hero() {
           <AnimatedHeroMessage className="mt-10 lg:hidden" />
 
           <div className="mt-6 text-center sm:text-left">
-            <p className="font-display font-bold text-lg text-ink">Dr Rahul Kumar, MDS Orthodontics</p>
+            <p className="font-display font-bold text-lg text-ink">{CLINIC.doctor}</p>
           </div>
         </motion.div>
       </div>

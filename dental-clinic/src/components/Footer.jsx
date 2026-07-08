@@ -11,14 +11,14 @@ export default function Footer() {
             <div className="flex items-center gap-2.5 mb-4">
               <ToothMark className="w-9 h-9" />
               <div className="leading-tight">
-                <p className="font-display font-bold text-white text-[15px]">Prakhar Pragya</p>
+                <p className="font-display font-bold text-white text-[15px]">Star</p>
                 <p className="text-[11px] tracking-wide text-primary font-semibold uppercase">
-                  Dental Clinic
+                  Dental Care
                 </p>
               </div>
             </div>
             <p className="text-sm leading-relaxed">
-              Painless, modern, and affordable dental care in the heart of Bhubaneswar.
+              Painless, modern, and affordable dental care in the heart of Sasaram.
             </p>
             <div className="mt-4 flex items-center gap-1.5 text-amber-400">
               {Array.from({ length: 5 }).map((_, i) => (

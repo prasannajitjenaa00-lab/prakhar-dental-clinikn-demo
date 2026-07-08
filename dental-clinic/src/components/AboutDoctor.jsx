@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { CheckCircle2 } from "lucide-react";
 import { SmileArc } from "./Brand";
-import { WHY_CHOOSE_US } from "../data/content";
+import { WHY_CHOOSE_US, CLINIC } from "../data/content";
 
 const points = [
   "15+ Years Experience",
@@ -26,7 +26,7 @@ export default function AboutDoctor() {
             <div className="relative rounded-[2.5rem] bg-gradient-to-b from-[#EAF3FF] to-white p-8 shadow-[0_30px_60px_rgba(10,132,255,0.12)]">
               <img
                 src="/doctor.png"
-                alt="Dr. Prakhar"
+                alt={CLINIC.doctor}
                 className="w-full h-auto rounded-[1.5rem] object-cover"
               />
             </div>
@@ -48,15 +48,15 @@ export default function AboutDoctor() {
             </p>
             <h2 className="font-display font-bold text-3xl sm:text-4xl text-ink">
               <span className="smile-underline">
-                Dr. Prakhar
+                {CLINIC.doctor}
                 <SmileArc className="w-full h-3.5" />
               </span>
             </h2>
             <p className="mt-6 text-ink-soft leading-relaxed">
-              Dr. Prakhar has dedicated his career to providing high-quality, painless
-              dental treatments using modern technology. His patient-first approach and
+              {CLINIC.doctor} has dedicated her career to providing high-quality, painless
+              dental treatments using modern technology. Her patient-first approach and
               years of experience have earned the trust of hundreds of happy patients
-              across Bhubaneswar.
+              across Sasaram.
             </p>
 
             <div className="mt-7 grid sm:grid-cols-2 gap-3.5">

@@ -36,7 +36,7 @@ export default function Contact() {
           >
             <iframe
               title="Clinic Location"
-              src="https://www.google.com/maps?q=Master+Canteen+Square,+Bhubaneswar,+Odisha&output=embed"
+              src="https://www.google.com/maps?q=Ground+Floor,+CMC+Building,+Kali+Asthan,+Navaratan+Bazar,+Laxkariganj,+Sasaram,+Bihar+821115&output=embed"
               className="w-full h-full min-h-[340px] border-0"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
